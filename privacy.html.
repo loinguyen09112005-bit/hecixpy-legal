@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách bảo mật | HECIXPY</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0b1020;color:#e5e7eb;margin:0;padding:30px 16px;line-height:1.8}
+main{max-width:850px;margin:auto;background:#151d32;padding:35px;border-radius:16px}
+h1{color:#60a5fa}h2{color:#93c5fd}
+p,li{color:#cbd5e1}
+footer{margin-top:35px;color:#64748b;border-top:1px solid #334155;padding-top:20px}
+</style>
+</head>
+<body>
+<main>
+<h1>CHÍNH SÁCH BẢO MẬT</h1>
+<p><b>HECIXPY • SERVER NETWORK</b></p>
+<p>Cập nhật lần cuối: 03/12/2026</p>
+
+<h2>1. Giới thiệu</h2>
+<p>HECIXPY tôn trọng quyền riêng tư của người dùng và cam kết xử lý dữ liệu có trách nhiệm khi bạn sử dụng Discord Bot.</p>
+
+<h2>2. Thông tin được xử lý</h2>
+<p>Tùy thuộc vào chức năng được bật, bot có thể xử lý:</p>
+<ul>
+<li>Discord User ID: Nhận diện người dùng.</li>
+<li>Discord Server ID: Nhận diện máy chủ.</li>
+<li>Discord Channel ID: Xác định kênh hoạt động.</li>
+<li>Discord Role ID: Kiểm tra quyền hạn.</li>
+<li>Nội dung tin nhắn: Khi chức năng kiểm duyệt hoặc xử lý tin nhắn yêu cầu.</li>
+<li>Dữ liệu cảnh cáo và lịch sử vi phạm: Phục vụ quản lý máy chủ.</li>
+</ul>
+
+<h2>3. Mục đích sử dụng</h2>
+<ul>
+<li>Cung cấp các chức năng của bot.</li>
+<li>Quản lý thành viên và hoạt động máy chủ.</li>
+<li>Phát hiện spam và hành vi vi phạm.</li>
+<li>Hỗ trợ quản trị viên xử lý vi phạm.</li>
+<li>Khắc phục lỗi và cải thiện dịch vụ.</li>
+</ul>
+
+<h2>4. Lưu trữ dữ liệu</h2>
+<p>Dữ liệu được lưu trữ trong phạm vi cần thiết để vận hành các chức năng của bot. Thời gian lưu trữ phụ thuộc vào loại dữ liệu và cấu hình thực tế.</p>
+
+<h2>5. Chia sẻ dữ liệu</h2>
+<p>HECIXPY không bán dữ liệu cá nhân. Dữ liệu có thể được xử lý bởi nhà cung cấp dịch vụ kỹ thuật cần thiết để vận hành bot hoặc cung cấp theo yêu cầu pháp lý hợp lệ.</p>
+
+<h2>6. Bảo mật thông tin</h2>
+<p>Chúng tôi áp dụng các biện pháp hợp lý nhằm hạn chế truy cập trái phép, mất mát hoặc tiết lộ dữ liệu.</p>
+
+<h2>7. Quyền của người dùng</h2>
+<p>Người dùng có thể liên hệ quản trị viên để yêu cầu kiểm tra, chỉnh sửa hoặc xóa dữ liệu cá nhân khi phù hợp.</p>
+
+<h2>8. Thay đổi chính sách</h2>
+<p>Chính sách có thể được cập nhật để phù hợp với hoạt động và chức năng mới của bot. Phiên bản mới nhất sẽ được công bố tại trang này.</p>
+
+<h2>9. Liên hệ</h2>
+<p>Nếu có thắc mắc về quyền riêng tư, vui lòng liên hệ đội ngũ quản trị HECIXPY thông qua máy chủ Discord chính thức.</p>
+
+<footer>© 2026 HECIXPY • SERVER NETWORK</footer>
+</main>
+</body>
+</html>
