@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Điều khoản dịch vụ | HECIXPY</title>
+<style>
+body{font-family:Arial,sans-serif;background:#0b1020;color:#e5e7eb;margin:0;padding:30px 16px;line-height:1.8}
+main{max-width:850px;margin:auto;background:#151d32;padding:35px;border-radius:16px}
+h1{color:#60a5fa}h2{color:#93c5fd}
+p,li{color:#cbd5e1}
+footer{margin-top:35px;color:#64748b;border-top:1px solid #334155;padding-top:20px}
+</style>
+</head>
+<body>
+<main>
+<h1>ĐIỀU KHOẢN DỊCH VỤ</h1>
+<p><b>HECIXPY • SERVER NETWORK</b></p>
+<p>Cập nhật lần cuối: 03/12/2026</p>
+
+<h2>1. Giới thiệu</h2>
+<p>Chào mừng bạn đến với HECIXPY Bot. Khi thêm hoặc sử dụng bot, bạn đồng ý tuân thủ các điều khoản dịch vụ này.</p>
+
+<h2>2. Quy định sử dụng</h2>
+<ul>
+<li>Không sử dụng bot cho mục đích vi phạm pháp luật.</li>
+<li>Không khai thác lỗi hoặc cố tình gây ảnh hưởng đến hoạt động của bot.</li>
+<li>Không sử dụng bot để spam, quấy rối hoặc gây hại cho người khác.</li>
+<li>Không lợi dụng quyền quản trị bot để thực hiện hành vi trái phép.</li>
+</ul>
+
+<h2>3. Quyền hạn quản trị</h2>
+<p>Quản trị viên máy chủ có trách nhiệm cấu hình và sử dụng bot hợp lý. HECIXPY có thể hạn chế hoặc ngừng cung cấp dịch vụ trong trường hợp bot bị lạm dụng.</p>
+
+<h2>4. Tính khả dụng</h2>
+<p>Chúng tôi cố gắng duy trì hoạt động ổn định nhưng không đảm bảo bot hoạt động liên tục. Bot có thể tạm ngừng để bảo trì, cập nhật hoặc xử lý sự cố.</p>
+
+<h2>5. Thay đổi điều khoản</h2>
+<p>Chúng tôi có thể cập nhật điều khoản khi cần thiết. Phiên bản mới nhất sẽ được công bố tại trang này.</p>
+
+<h2>6. Liên hệ</h2>
+<p>Mọi thắc mắc vui lòng liên hệ đội ngũ quản trị HECIXPY thông qua máy chủ Discord chính thức.</p>
+
+<footer>© 2026 HECIXPY • SERVER NETWORK</footer>
+</main>
+</body>
+</html>
